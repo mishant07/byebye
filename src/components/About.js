@@ -61,13 +61,7 @@ export default function About() {
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
           
           {/* Left Column: Framed Image */}
-          <motion.div
-            initial={{ opacity: 0, scale: 0.95 }}
-            whileInView={{ opacity: 1, scale: 1 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.6 }}
-            className="lg:col-span-5 flex justify-center"
-          >
+          <div className="lg:col-span-5 flex justify-center">
             <div
               onMouseMove={handleMouseMove}
               onMouseLeave={handleMouseLeave}
@@ -97,16 +91,10 @@ export default function About() {
                 </div>
               </div>
             </div>
-          </motion.div>
+          </div>
 
           {/* Right Column: Bio Narrative & Pillars */}
-          <motion.div
-            initial={{ opacity: 0, x: 20 }}
-            whileInView={{ opacity: 1, x: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.6, delay: 0.15 }}
-            className="lg:col-span-7 space-y-6"
-          >
+          <div className="lg:col-span-7 space-y-6">
             <div className="space-y-4">
               <h3 className="text-2xl sm:text-3xl font-bold tracking-tight text-charcoal dark:text-cream">
                 Engineering Practical AI & Full-Stack Impact.
@@ -191,7 +179,7 @@ export default function About() {
               </a>
             </div>
 
-          </motion.div>
+          </div>
 
         </div>
       </div>

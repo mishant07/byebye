@@ -36,7 +36,7 @@ export const profileConfig = {
   // Key Stats
   stats: {
     hackathonWins: "1st & 2nd",
-    projectsBuilt: "4+",
+    projectsBuilt: "7+",
     offlinePrivacy: "100%",
     institution: "MAIT",
   },

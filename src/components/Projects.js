@@ -106,10 +106,6 @@ export default function Projects() {
           {realProjects.map((project, idx) => (
             <motion.div
               key={project.id}
-              initial={{ opacity: 0, y: 20 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              transition={{ duration: 0.5, delay: idx * 0.1 }}
               whileHover={{ y: -6, scale: 1.01 }}
               onMouseMove={(e) => {
                 const rect = e.currentTarget.getBoundingClientRect();

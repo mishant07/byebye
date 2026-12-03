@@ -67,13 +67,9 @@ export default function Experience() {
 
         {/* Honors Cards */}
         <div className="space-y-8">
-          {honors.map((item, idx) => (
-            <motion.div
+          {honors.map((item) => (
+            <div
               key={item.event}
-              initial={{ opacity: 0, y: 20 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              transition={{ duration: 0.5, delay: idx * 0.1 }}
               onMouseMove={(e) => {
                 const rect = e.currentTarget.getBoundingClientRect();
                 e.currentTarget.style.setProperty('--mouse-x', `${e.clientX - rect.left}px`);
@@ -139,7 +135,7 @@ export default function Experience() {
                   </span>
                 ))}
               </div>
-            </motion.div>
+            </div>
           ))}
         </div>
 

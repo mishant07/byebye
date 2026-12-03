@@ -6,7 +6,7 @@ const educationList = [
   {
     degree: 'Bachelor of Technology - Information Technology (IT)',
     institution: 'Maharaja Agrasen Institute of Technology (MAIT)',
-    period: '2024 – 2028',
+    period: '2025 – 2029',
     location: 'Delhi, India',
     description:
       'Pursuing B.Tech in IT with focus on Data Structures & Algorithms, Systems Architecture, Database Management, and Artificial Intelligence.',
@@ -22,16 +22,6 @@ const educationList = [
       'Graduated with distinction in Computer Science, Python programming, relational database systems, and foundational mathematics.',
     badge: 'High School Diploma',
     highlight: 'Computer Science Stream',
-  },
-  {
-    degree: 'Foundational Systems & Full-Stack Engineering',
-    institution: 'Independent Technical Coursework & Open Source',
-    period: '2023 – Present',
-    location: 'Delhi, India',
-    description:
-      'Continuous advanced coursework in modern React architectures, asynchronous FastAPI microservices, on-device vector search, and WebRTC protocols.',
-    badge: 'Specialized Track',
-    highlight: 'Full-Stack & Systems Focus',
   },
 ];
 
@@ -54,14 +44,10 @@ export default function Education() {
         </div>
 
         {/* Education Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-          {educationList.map((edu, idx) => (
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-4xl mx-auto">
+          {educationList.map((edu) => (
             <motion.div
               key={edu.institution}
-              initial={{ opacity: 0, y: 20 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              transition={{ duration: 0.5, delay: idx * 0.1 }}
               whileHover={{ y: -6, scale: 1.01 }}
               onMouseMove={(e) => {
                 const rect = e.currentTarget.getBoundingClientRect();

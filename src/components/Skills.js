@@ -257,11 +257,8 @@ export default function Skills() {
                 {/* Micro Level Indicator */}
                 <div className="w-full pt-1">
                   <div className="w-full h-1.5 rounded-full bg-slate-100 dark:bg-slate-800 overflow-hidden">
-                    <motion.div
-                      initial={{ width: 0 }}
-                      whileInView={{ width: skill.level }}
-                      viewport={{ once: true }}
-                      transition={{ duration: 1, ease: 'easeOut', delay: idx * 0.04 }}
+                    <div
+                      style={{ width: skill.level }}
                       className="h-full rounded-full bg-gradient-to-r from-primary to-accentGold"
                     />
                   </div>

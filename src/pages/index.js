@@ -1,7 +1,6 @@
 import React from 'react';
 import Head from 'next/head';
 import Navbar from '@/components/Navbar';
-import ScrollProgress from '@/components/ScrollProgress';
 import BackgroundDepth from '@/components/BackgroundDepth';
 import Hero from '@/components/Hero';
 import FootballMarquee from '@/components/FootballMarquee';
@@ -33,9 +32,6 @@ export default function Home() {
 
       <div className="relative min-h-screen text-charcoal dark:text-cream selection:bg-gold/30 selection:text-white transition-colors duration-400 overflow-x-clip font-sans">
         
-        {/* Top Scroll Indicator */}
-        <ScrollProgress />
-
         {/* Global Cinematic Background Atmosphere */}
         {mounted && <BackgroundDepth theme={theme} />}
 
