@@ -2,31 +2,19 @@
 import React, { useEffect, useState } from 'react';
 import { motion, useMotionValue, useSpring } from 'framer-motion';
 
-const THOR_ASCII = [
-  '          ⚡                 /\\                 ⚡',
-  '         / /               .\'  \'.               \\ \\',
-  '        /_/     /\\        /      \\        /\\     \\_\\',
-  '                \\ \\      |  .--.  |      / /',
-  '                 \\ \\____/  /    \\  \\____/ /',
-  '                  \\____   | (o)(o)|   ____/',
-  '                       \\  |   /\\  |  /',
-  '                        \\ |  \\__/ | /',
-  '                   .-----\' `----\' `-----.',
-  '                  /   /   /|    |\\   \\   \\',
-  '                 /   /   / | () | \\   \\   \\     __________',
-  '                /   /   /  |____|  \\   \\   \\   |          |',
-  '               /   /   /  /      \\  \\   \\   \\  |  MJOLNIR |',
-  '              /   /   |  |  ()()  |  |   \\   \\_|__________|',
-  '             /___/    |  |  ()()  |  |    \\____/    ||',
-  '                      |  |________|  |              ||',
-  '                     /|    |    |    |\\             ||',
-  '                    / |    |    |    | \\            ()',
-  '                   /  |    |    |    |  \\',
-  '                  \'   |____|    |____|   \'',
-  '                      |    |    |    |',
-  '                      |    |    |    |',
-  '                     _|____|    |____|_',
-  '                    (______)    (______)',
+const THAR_ASCII = [
+  '                _________________________________',
+  '               /        |               |        \\',
+  '              /   ___   |    _______    |   ___   \\',
+  '         .--./   |   |  |   |       |   |  |   |   \\__________',
+  '        |    |   |___|  |   |_______|   |  |___|    |         \\',
+  '        | () |__________|_______________|___________|____   (O)|',
+  '        |____|     .------.               .------.       \\_____|',
+  '         \\__/     /  .--.  \\             /  .--.  \\      |_____|',
+  '                 |  ( () )  |===========|  ( () )  |=====/',
+  '                  \\  `--\'  /             \\  `--\'  /',
+  '                   `------\'    THAR 4x4   `------\'',
+  '        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~',
 ].join('\n');
 
 export default function BackgroundDepth({ theme = 'dark' }) {
@@ -162,7 +150,7 @@ export default function BackgroundDepth({ theme = 'dark' }) {
         </svg>
       </div>
 
-      {/* 6. Subtle Thor & Mjolnir ASCII Art Watermark */}
+      {/* 6. Subtle Mahindra Thar 4x4 ASCII Art Watermark */}
       <div
         className="absolute inset-0 flex items-center justify-end pr-4 sm:pr-12 lg:pr-20 pointer-events-none select-none overflow-hidden"
         style={{
@@ -171,9 +159,9 @@ export default function BackgroundDepth({ theme = 'dark' }) {
         }}
       >
         <pre
-          className="font-mono text-[9px] sm:text-[11px] md:text-[13px] leading-[1.15] tracking-tight text-charcoal dark:text-gold opacity-[0.045] dark:opacity-[0.065] whitespace-pre"
+          className="font-mono text-[8px] sm:text-[10px] md:text-[12px] leading-[1.2] tracking-tight text-charcoal dark:text-gold opacity-[0.045] dark:opacity-[0.065] whitespace-pre"
         >
-          {THOR_ASCII}
+          {THAR_ASCII}
         </pre>
       </div>
 
