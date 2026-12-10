@@ -2,6 +2,33 @@
 import React, { useEffect, useState } from 'react';
 import { motion, useMotionValue, useSpring } from 'framer-motion';
 
+const THOR_ASCII = [
+  '          ⚡                 /\\                 ⚡',
+  '         / /               .\'  \'.               \\ \\',
+  '        /_/     /\\        /      \\        /\\     \\_\\',
+  '                \\ \\      |  .--.  |      / /',
+  '                 \\ \\____/  /    \\  \\____/ /',
+  '                  \\____   | (o)(o)|   ____/',
+  '                       \\  |   /\\  |  /',
+  '                        \\ |  \\__/ | /',
+  '                   .-----\' `----\' `-----.',
+  '                  /   /   /|    |\\   \\   \\',
+  '                 /   /   / | () | \\   \\   \\     __________',
+  '                /   /   /  |____|  \\   \\   \\   |          |',
+  '               /   /   /  /      \\  \\   \\   \\  |  MJOLNIR |',
+  '              /   /   |  |  ()()  |  |   \\   \\_|__________|',
+  '             /___/    |  |  ()()  |  |    \\____/    ||',
+  '                      |  |________|  |              ||',
+  '                     /|    |    |    |\\             ||',
+  '                    / |    |    |    | \\            ()',
+  '                   /  |    |    |    |  \\',
+  '                  \'   |____|    |____|   \'',
+  '                      |    |    |    |',
+  '                      |    |    |    |',
+  '                     _|____|    |____|_',
+  '                    (______)    (______)',
+].join('\n');
+
 export default function BackgroundDepth({ theme = 'dark' }) {
   const isDark = theme === 'dark';
   const [isTouchDevice, setIsTouchDevice] = useState(false);
@@ -133,6 +160,21 @@ export default function BackgroundDepth({ theme = 'dark' }) {
           <rect x="360" y="1260" width="280" height="90" />
           <path d="M 400 1110 A 110 110 0 0 1 600 1110" />
         </svg>
+      </div>
+
+      {/* 6. Subtle Thor & Mjolnir ASCII Art Watermark */}
+      <div
+        className="absolute inset-0 flex items-center justify-end pr-4 sm:pr-12 lg:pr-20 pointer-events-none select-none overflow-hidden"
+        style={{
+          maskImage: 'radial-gradient(ellipse at center, black 40%, transparent 85%)',
+          WebkitMaskImage: 'radial-gradient(ellipse at center, black 40%, transparent 85%)',
+        }}
+      >
+        <pre
+          className="font-mono text-[9px] sm:text-[11px] md:text-[13px] leading-[1.15] tracking-tight text-charcoal dark:text-gold opacity-[0.045] dark:opacity-[0.065] whitespace-pre"
+        >
+          {THOR_ASCII}
+        </pre>
       </div>
 
     </div>
