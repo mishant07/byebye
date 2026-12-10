@@ -60,9 +60,6 @@ export default function Footer() {
             <a href="#education" className="hover:text-primary transition-colors">
               Education
             </a>
-            <a href="#photography" className="hover:text-primary transition-colors">
-              Photography
-            </a>
             <a href="#contact" className="hover:text-primary transition-colors">
               Contact
             </a>

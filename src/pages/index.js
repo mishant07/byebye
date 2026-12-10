@@ -11,7 +11,6 @@ import Skills from '@/components/Skills';
 import TechSphere3D from '@/components/TechSphere3D';
 import Experience from '@/components/Experience';
 import Education from '@/components/Education';
-import Photography from '@/components/Photography';
 import Contact from '@/components/Contact';
 import Footer from '@/components/Footer';
 import { useTheme } from './_app';
@@ -56,7 +55,6 @@ export default function Home() {
           <TechSphere3D />
           <Experience />
           <Education />
-          <Photography />
           <Contact />
         </main>
 

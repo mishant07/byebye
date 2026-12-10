@@ -1,15 +1,9 @@
 import React, { useState, useEffect, useRef } from 'react';
-import dynamic from 'next/dynamic';
 import { motion, AnimatePresence, useMotionValue, useSpring } from 'framer-motion';
 import { ArrowUpRight, FileDown, Sparkles, Code2, Cpu, Clock } from 'lucide-react';
 import { CircularBadge } from './Icons';
 import { profileConfig } from '@/config/profile';
 import { useTheme } from '@/pages/_app';
-
-// Lazy-load Three.js football canvas strictly for the hero section
-const ThreeCanvas = dynamic(() => import('@/components/ThreeCanvas'), {
-  ssr: false,
-});
 
 const rotatingTitles = [
   'Full-Stack Engineering',
@@ -263,22 +257,14 @@ export default function Hero() {
             </motion.div>
           </div>
 
-          {/* Right Column: 3D Interactive Hero Card & Football */}
+          {/* Right Column: 3D Interactive Hero Card */}
           <motion.div
             initial={{ opacity: 0, scale: 0.95 }}
             animate={{ opacity: 1, scale: 1 }}
             transition={{ duration: 0.85, ease: [0.16, 1, 0.3, 1], delay: 0.2 }}
             className="lg:col-span-5 flex items-center justify-center relative min-h-[460px]"
           >
-            {/* 1. 3D Football - Positioned strictly behind the card on the right side (~40% reduced size) */}
-            <div 
-              className="absolute w-[380px] h-[380px] sm:w-[440px] sm:h-[440px] pointer-events-none -z-10 flex items-center justify-center"
-              aria-hidden="true"
-            >
-              {mounted && <ThreeCanvas theme={theme} />}
-            </div>
-
-            {/* 2. Interactive Profile Card with Safe Anchor Points */}
+            {/* Interactive Profile Card with Safe Anchor Points */}
             <div className="relative">
               
               {/* Floating Tech Chip 1 (Top Left) - Float phase 1 */}

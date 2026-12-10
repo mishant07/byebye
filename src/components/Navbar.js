@@ -26,7 +26,6 @@ export default function Navbar() {
     { name: 'Skills', href: '#skills' },
     { name: 'Honors', href: '#honors' },
     { name: 'Education', href: '#education' },
-    { name: 'Photography', href: '#photography' },
     { name: 'Contact', href: '#contact' },
   ];
 
