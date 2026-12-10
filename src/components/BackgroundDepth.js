@@ -2,6 +2,29 @@
 import React, { useEffect, useState } from 'react';
 import { motion, useMotionValue, useSpring } from 'framer-motion';
 
+const THOR_ASCII = [
+  '          ⚡                 /\\                 ⚡',
+  '         / /               .\'  \'.               \\ \\',
+  '        /_/     /\\        /      \\        /\\     \\_\\',
+  '                \\ \\      |  .--.  |      / /',
+  '                 \\ \\____/  /    \\  \\____/ /',
+  '                  \\____   | (o)(o)|   ____/',
+  '                       \\  |   /\\  |  /',
+  '                        \\ |  \\__/ | /',
+  '                   .-----\' `----\' `-----.',
+  '                  /   /   /|    |\\   \\   \\',
+  '                 /   /   / | () | \\   \\   \\     __________',
+  '                /   /   /  |____|  \\   \\   \\   |          |',
+  '               /   /   /  /      \\  \\   \\   \\  |  MJOLNIR |',
+  '              /   /   |  |  ()()  |  |   \\   \\_|__________|',
+  '             /___/    |  |  ()()  |  |    \\____/    ||',
+  '                      |  |________|  |              ||',
+  '                     /|    |    |    |\\             ||',
+  '                    / |    |    |    | \\            ()',
+  '                   /  |    |    |    |  \\',
+  '                  \'   |____|    |____|   \'',
+].join('\n');
+
 const THAR_ASCII = [
   '                _________________________________',
   '               /        |               |        \\',
@@ -150,17 +173,15 @@ export default function BackgroundDepth({ theme = 'dark' }) {
         </svg>
       </div>
 
-      {/* 6. Subtle Mahindra Thar 4x4 ASCII Art Watermark */}
-      <div
-        className="absolute inset-0 flex items-center justify-end pr-4 sm:pr-12 lg:pr-20 pointer-events-none select-none overflow-hidden"
-        style={{
-          maskImage: 'radial-gradient(ellipse at center, black 40%, transparent 85%)',
-          WebkitMaskImage: 'radial-gradient(ellipse at center, black 40%, transparent 85%)',
-        }}
-      >
-        <pre
-          className="font-mono text-[8px] sm:text-[10px] md:text-[12px] leading-[1.2] tracking-tight text-charcoal dark:text-gold opacity-[0.045] dark:opacity-[0.065] whitespace-pre"
-        >
+      {/* 6. Subtle Thor & Mjolnir (Bottom-Left) & Mahindra Thar 4x4 (Bottom-Right) ASCII Art */}
+      <div className="absolute bottom-4 left-4 sm:bottom-8 sm:left-10 pointer-events-none select-none overflow-hidden hidden sm:block">
+        <pre className="font-mono text-[8px] sm:text-[9px] md:text-[10px] leading-[1.15] tracking-tight text-charcoal dark:text-gold opacity-[0.14] dark:opacity-[0.18] whitespace-pre">
+          {THOR_ASCII}
+        </pre>
+      </div>
+
+      <div className="absolute bottom-4 right-4 sm:bottom-8 sm:right-10 pointer-events-none select-none overflow-hidden hidden sm:block">
+        <pre className="font-mono text-[8px] sm:text-[9px] md:text-[10px] leading-[1.2] tracking-tight text-charcoal dark:text-gold opacity-[0.14] dark:opacity-[0.18] whitespace-pre">
           {THAR_ASCII}
         </pre>
       </div>
